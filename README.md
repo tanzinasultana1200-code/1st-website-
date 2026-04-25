@@ -129,7 +129,6 @@ This is my first website.</p>
 <hr>
 
 <h3>Music</h3>
-
 <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d">
 
 </div>
@@ -197,9 +196,6 @@ This is my first website.</p>
 
 <h3>Netherlands (Flowers)</h3>
 <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07">
-
-<h3>Amazon Forest</h3>
-<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
 
 </div>
 
